@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T04:18:44.323455+00:00",
+  "timestamp": "2026-12-06T13:51:07.515282+00:00",
   "regions": {
     "us": {
       "attention": -0.020295766545033764,
@@ -23,8 +23,8 @@
     "narrative": "live",
     "narrative_age_minutes": {
       "us": 0,
-      "uk": 0,
-      "india": 0
+      "uk": 569,
+      "india": 569
     }
   }
 }
