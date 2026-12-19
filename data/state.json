@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-18T22:34:15.219290+00:00",
+  "timestamp": "2026-12-19T01:44:28.374256+00:00",
   "regions": {
     "us": {
-      "attention": -0.20194056621475653,
+      "attention": -0.16381424400355232,
       "market": -0.09804767183177779,
       "narrative": null
     },
     "uk": {
-      "attention": -0.2544790905270066,
+      "attention": -0.21693449079890753,
       "market": -0.4847559504185267,
       "narrative": null
     },
     "india": {
-      "attention": -0.11784990348299261,
+      "attention": -0.07917328785607645,
       "market": -0.2837978129375018,
       "narrative": null
     }
