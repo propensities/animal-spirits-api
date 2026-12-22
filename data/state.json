@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-22T17:05:58.247965+00:00",
+  "timestamp": "2026-12-22T22:00:44.717522+00:00",
   "regions": {
     "us": {
-      "attention": 0.04418753439250502,
+      "attention": -0.02606293891262228,
       "market": 0.11856836351419701,
       "narrative": -0.1626816311779677
     },
     "uk": {
-      "attention": 0.031348413464272355,
+      "attention": -0.03890683211114098,
       "market": -0.14745363499220965,
       "narrative": -0.03915996425689258
     },
     "india": {
-      "attention": 0.0904009549805569,
+      "attention": 0.014255518412783035,
       "market": -0.17674038650051876,
       "narrative": -0.39418050864781473
     }
@@ -20,11 +20,11 @@
   "meta": {
     "attention": "live",
     "market": "live",
-    "narrative": "live",
+    "narrative": "stale",
     "narrative_age_minutes": {
-      "us": 0,
-      "uk": 465,
-      "india": 465
+      "us": 294,
+      "uk": 759,
+      "india": 759
     }
   }
 }
