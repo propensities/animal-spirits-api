@@ -59,7 +59,7 @@
       125.7082,
       125.3748
     ],
-    "expires_at": 1798746840.611799
+    "expires_at": 1798764974.5062673
   },
   "fred:BAMLH0A0HYM2": {
     "value": [
@@ -124,7 +124,7 @@
       3.51,
       3.56
     ],
-    "expires_at": 1798746840.6834998
+    "expires_at": 1798764974.4662101
   },
   "fred:VIXCLS": {
     "value": [
@@ -189,14 +189,14 @@
       15.55,
       16.82
     ],
-    "expires_at": 1798746840.6029832
+    "expires_at": 1798764974.4890978
   },
   "gdelt_tone_last_good:US": {
     "value": {
-      "tone": -1.7637,
-      "observed_at": 1798743240.2082045
+      "tone": -1.7853,
+      "observed_at": 1798761373.99618
     },
-    "expires_at": 1799348108.8090765
+    "expires_at": 1799366202.9661717
   },
   "gdelt_tone_last_good:IN": {
     "value": {
@@ -207,10 +207,10 @@
   },
   "gdelt_tone_last_good:UK": {
     "value": {
-      "tone": 0.0,
-      "observed_at": 1798743240.2082045
+      "tone": -6.0942,
+      "observed_at": 1798761373.99618
     },
-    "expires_at": 1799348168.4467595
+    "expires_at": 1799366258.3862793
   },
   "wiki:Inflation": {
     "value": [
@@ -246,7 +246,7 @@
       1377.0,
       1173.0
     ],
-    "expires_at": 1798745040.3442397
+    "expires_at": 1798763174.1880167
   },
   "wiki:Economic_bubble": {
     "value": [
@@ -282,7 +282,7 @@
       276.0,
       240.0
     ],
-    "expires_at": 1798745040.3502233
+    "expires_at": 1798763174.1849806
   },
   "wiki:Stock_market_crash": {
     "value": [
@@ -318,7 +318,7 @@
       371.0,
       355.0
     ],
-    "expires_at": 1798745040.348725
+    "expires_at": 1798763174.1868393
   },
   "wiki:Layoff": {
     "value": [
@@ -354,7 +354,7 @@
       351.0,
       262.0
     ],
-    "expires_at": 1798745040.35169
+    "expires_at": 1798763174.184298
   },
   "wiki:Financial_crisis": {
     "value": [
@@ -390,7 +390,7 @@
       249.0,
       255.0
     ],
-    "expires_at": 1798745040.343613
+    "expires_at": 1798763174.1777086
   },
   "wiki:Unemployment": {
     "value": [
@@ -426,7 +426,7 @@
       610.0,
       416.0
     ],
-    "expires_at": 1798745040.3523123
+    "expires_at": 1798763174.1797526
   },
   "wiki:Bankruptcy": {
     "value": [
@@ -462,7 +462,7 @@
       858.0,
       715.0
     ],
-    "expires_at": 1798745040.340596
+    "expires_at": 1798763174.1770377
   },
   "wiki:Recession": {
     "value": [
@@ -498,7 +498,7 @@
       476.0,
       566.0
     ],
-    "expires_at": 1798745040.3496232
+    "expires_at": 1798763174.169586
   },
   "av:ISF.LON": {
     "value": [
@@ -849,7 +849,7 @@
       360.0,
       400.0
     ],
-    "expires_at": 1798745040.3954601
+    "expires_at": 1798763174.2746964
   },
   "wiki:Bull_market": {
     "value": [
@@ -885,14 +885,14 @@
       45.0,
       25.0
     ],
-    "expires_at": 1798745040.3928792
+    "expires_at": 1798763174.2776551
   },
   "gdelt_tone:UK": {
-    "value": 0.0,
-    "expires_at": 1798746968.4467487
+    "value": -6.0942,
+    "expires_at": 1798765058.3862667
   },
   "gdelt_tone:US": {
-    "value": -1.7637,
-    "expires_at": 1798746908.8090594
+    "value": -1.7853,
+    "expires_at": 1798765002.9661589
   }
 }
