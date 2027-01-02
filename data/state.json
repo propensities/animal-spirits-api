@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-02T08:34:11.925470+00:00",
+  "timestamp": "2027-01-02T15:53:44.787696+00:00",
   "regions": {
     "us": {
       "attention": -0.07657932359622108,
       "market": -0.1091278388979594,
-      "narrative": null
+      "narrative": -0.6755050642504263
     },
     "uk": {
       "attention": -0.15487653042493185,
@@ -22,9 +22,9 @@
     "market": "live",
     "narrative": "live",
     "narrative_age_minutes": {
-      "us": null,
-      "uk": 0,
-      "india": 0
+      "us": 0,
+      "uk": 439,
+      "india": 439
     }
   }
 }
